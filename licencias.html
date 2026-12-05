@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fuerteventura a pie</title>
+    <meta name="description"
+        content="Rutas a pie desde el Parque Tecnológico de Fuerteventura / Walking routes from the Fuerteventura Technology Park">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-page="licencias">
+    <a class="skip-link" href="#main" data-i18n="skip"></a>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-roca" aria-label="Principal">
+            <div class="container">
+                <a class="navbar-brand display-font fs-4" href="index.html" data-i18n="brand"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Menu"><span
+                        class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav_home"></a></li>
+                        <li class="nav-item"><a class="nav-link" href="rutas.html" data-i18n="nav_routes"></a></li>
+                        <li class="nav-item"><a class="nav-link" href="licencias.html" aria-current="page"
+                                data-i18n="nav_legal"></a></li>
+                    </ul>
+                    <div class="d-flex flex-wrap gap-2 align-items-center">
+                        <div class="btn-group" role="group" data-i18n-attr="aria-label:lang_label">
+                            <button class="btn btn-sm btn-outline-light lang-btn" data-lang="es" lang="es"
+                                aria-pressed="true">Español</button>
+                            <button class="btn btn-sm btn-outline-light lang-btn" data-lang="en" lang="en"
+                                aria-pressed="false">English</button>
+                        </div>
+                        <button class="btn btn-sm btn-outline-light" data-bs-toggle="offcanvas"
+                            data-bs-target="#a11y-panel" aria-controls="a11y-panel" data-i18n="a11y_btn"></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main id="main" tabindex="-1">
+        <div class="container py-4">
+            <h1 data-i18n="leg_title"></h1>
+            <p data-i18n="leg_lead"></p>
+            <section aria-labelledby="own">
+                <h2 id="own" data-i18n="leg_own_t"></h2>
+                <p data-i18n="leg_own_p"></p>
+            </section>
+            <section aria-labelledby="phs" class="mt-4">
+                <h2 id="phs" data-i18n="leg_ph_t"></h2>
+                <div class="table-responsive">
+                    <table class="table table-bordered bg-white">
+                        <thead>
+                            <tr>
+                                <th scope="col" data-i18n="col_file"></th>
+                                <th scope="col" data-i18n="col_author"></th>
+                                <th scope="col" data-i18n="col_license"></th>
+                                <th scope="col" data-i18n="col_link"></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row"><code>images/estancos-tetir.jpg</code></th>
+                                <td data-i18n="ph_pending"></td>
+                                <td data-i18n="ph_pending"></td>
+                                <td data-i18n="ph_pending"></td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><code>images/rio-cabras.jpg</code></th>
+                                <td data-i18n="ph_pending"></td>
+                                <td data-i18n="ph_pending"></td>
+                                <td data-i18n="ph_pending"></td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><code>images/casillas-del-angel.jpg</code></th>
+                                <td data-i18n="ph_pending"></td>
+                                <td data-i18n="ph_pending"></td>
+                                <td data-i18n="ph_pending"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section aria-labelledby="sws" class="mt-4">
+                <h2 id="sws" data-i18n="leg_sw_t"></h2>
+                <div class="table-responsive">
+                    <table class="table table-bordered bg-white">
+                        <thead>
+                            <tr>
+                                <th scope="col" data-i18n="col_item"></th>
+                                <th scope="col" data-i18n="col_license"></th>
+                                <th scope="col" data-i18n="col_use"></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Bootstrap 5.3.3</th>
+                                <td>MIT</td>
+                                <td>CSS/JS</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">React 18.3.1 / ReactDOM</th>
+                                <td>MIT</td>
+                                <td>UI</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">htm 3.1.1</th>
+                                <td>Apache-2.0</td>
+                                <td>JSX</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Leaflet 1.9.4</th>
+                                <td>BSD-2-Clause</td>
+                                <td>Map</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">OpenStreetMap</th>
+                                <td>ODbL · © OpenStreetMap contributors</td>
+                                <td>Base map</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">OpenTopoMap</th>
+                                <td>CC BY-SA 3.0</td>
+                                <td>Topo map</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Esri World Imagery</th>
+                                <td>Esri terms of use</td>
+                                <td>Satellite</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Atkinson Hyperlegible, Bricolage Grotesque</th>
+                                <td>SIL OFL 1.1</td>
+                                <td>Fonts</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section aria-labelledby="ac" class="mt-4">
+                <h2 id="ac" data-i18n="leg_a11y_t"></h2>
+                <p data-i18n="leg_a11y_p"></p>
+            </section>
+            <section aria-labelledby="ce" class="mt-4">
+                <h2 id="ce" data-i18n="leg_cert_t"></h2>
+                <p data-i18n="leg_cert_p"></p>
+            </section>
+        </div>
+    </main>
+    <footer class="py-4">
+        <div class="container">
+            <p class="mb-1" data-i18n="foot_copy"></p>
+            <p class="mb-1" data-i18n="foot_map"></p>
+            <p class="m-0"><a href="licencias.html" data-i18n="foot_legal"></a></p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/common.js"></script>
+</body>
+
+</html>

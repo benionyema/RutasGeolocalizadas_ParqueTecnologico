@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fuerteventura a pie</title>
+    <meta name="description"
+        content="Rutas a pie desde el Parque Tecnológico de Fuerteventura / Walking routes from the Fuerteventura Technology Park">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-page="home">
+    <a class="skip-link" href="#main" data-i18n="skip"></a>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-roca" aria-label="Principal">
+            <div class="container">
+                <a class="navbar-brand display-font fs-4" href="index.html" data-i18n="brand"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Menu"><span
+                        class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page"
+                                data-i18n="nav_home"></a></li>
+                        <li class="nav-item"><a class="nav-link" href="rutas.html" data-i18n="nav_routes"></a></li>
+                        <li class="nav-item"><a class="nav-link" href="licencias.html" data-i18n="nav_legal"></a></li>
+                    </ul>
+                    <div class="d-flex flex-wrap gap-2 align-items-center">
+                        <div class="btn-group" role="group" data-i18n-attr="aria-label:lang_label">
+                            <button class="btn btn-sm btn-outline-light lang-btn" data-lang="es" lang="es"
+                                aria-pressed="true">Español</button>
+                            <button class="btn btn-sm btn-outline-light lang-btn" data-lang="en" lang="en"
+                                aria-pressed="false">English</button>
+                        </div>
+                        <button class="btn btn-sm btn-outline-light" data-bs-toggle="offcanvas"
+                            data-bs-target="#a11y-panel" aria-controls="a11y-panel" data-i18n="a11y_btn"></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main id="main" tabindex="-1">
+        <section class="hero" aria-labelledby="h1">
+            <div class="container py-5">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <h1 id="h1" data-i18n="hero_title"></h1>
+                        <p class="lead my-4" data-i18n="hero_lead"></p>
+                        <p class="coord mb-4"><small data-i18n="coord_label"></small>28.52365° <span
+                                data-i18n="north"></span> · 13.89290° <span data-i18n="west"></span></p>
+                        <div class="d-flex flex-wrap gap-2"><a class="btn btn-primary btn-lg" href="rutas.html"
+                                data-i18n="cta_routes"></a><a class="btn btn-outline-light btn-lg" href="#planifica"
+                                data-i18n="cta_plan"></a></div>
+                    </div>
+                    <div class="col-lg-5 text-center"><svg class="contours" viewBox="0 0 420 320" aria-hidden="true"
+                            focusable="false">
+                            <defs>
+                                <path id="c"
+                                    d="M20,100 C20,40 90,10 160,30 C230,50 280,110 250,170 C220,230 120,250 60,210 C30,190 20,150 20,100Z" />
+                            </defs>
+                            <use href="#c" class="ring"
+                                transform="translate(210 160) scale(0.25) translate(-135 -130)" />
+                            <use href="#c" class="ring"
+                                transform="translate(210 160) scale(0.45) translate(-135 -130)" />
+                            <use href="#c" class="ring"
+                                transform="translate(210 160) scale(0.65) translate(-135 -130)" />
+                            <use href="#c" class="ring"
+                                transform="translate(210 160) scale(0.85) translate(-135 -130)" />
+                            <use href="#c" class="ring"
+                                transform="translate(210 160) scale(1.05) translate(-135 -130)" />
+                            <use href="#c" class="ring"
+                                transform="translate(210 160) scale(1.3) translate(-135 -130)" />
+                            <circle class="halo" cx="210" cy="160" r="16" />
+                            <circle class="pin" cx="210" cy="160" r="7" />
+                        </svg></div>
+                </div>
+            </div>
+            <svg class="strata" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                <path d="M0 60V28C200 6 380 50 600 28S1000 8 1200 30V60Z" fill="#E8D5A3" />
+                <path d="M0 60V44C240 24 420 58 640 42S1020 30 1200 46V60Z" fill="#F6F8F6" />
+            </svg>
+        </section>
+        <section class="py-5" aria-labelledby="feat">
+            <div class="container">
+                <h2 id="feat" data-i18n="feat_title"></h2>
+                <p data-i18n="feat_lead"></p>
+                <div id="featured-root"></div>
+            </div>
+        </section>
+        <section class="py-5 sec-jable" id="planifica" aria-labelledby="plan">
+            <div class="container">
+                <h2 id="plan" data-i18n="plan_title"></h2>
+                <p data-i18n="plan_lead"></p>
+                <div id="planner-root"></div>
+            </div>
+        </section>
+        <section class="py-5" id="paleta" aria-labelledby="pal">
+            <div class="container">
+                <h2 id="pal" data-i18n="pal_title"></h2>
+                <p data-i18n="pal_lead"></p>
+                <div class="row g-3">
+                    <div class="col-6 col-md">
+                        <div class="swatch" style="background:#12232A" role="img" aria-label="#12232A"></div>
+                        <h3 class="h6 mt-2 mb-1" data-i18n="pal_basalto_n"></h3>
+                        <p class="small" data-i18n="pal_basalto_d"></p>
+                    </div>
+                    <div class="col-6 col-md">
+                        <div class="swatch" style="background:#0A6F7A" role="img" aria-label="#0A6F7A"></div>
+                        <h3 class="h6 mt-2 mb-1" data-i18n="pal_atlantico_n"></h3>
+                        <p class="small" data-i18n="pal_atlantico_d"></p>
+                    </div>
+                    <div class="col-6 col-md">
+                        <div class="swatch" style="background:#E8D5A3" role="img" aria-label="#E8D5A3"></div>
+                        <h3 class="h6 mt-2 mb-1" data-i18n="pal_jable_n"></h3>
+                        <p class="small" data-i18n="pal_jable_d"></p>
+                    </div>
+                    <div class="col-6 col-md">
+                        <div class="swatch" style="background:#F6F8F6" role="img" aria-label="#F6F8F6"></div>
+                        <h3 class="h6 mt-2 mb-1" data-i18n="pal_cal_n"></h3>
+                        <p class="small" data-i18n="pal_cal_d"></p>
+                    </div>
+                    <div class="col-6 col-md">
+                        <div class="swatch" style="background:#A3264B" role="img" aria-label="#A3264B"></div>
+                        <h3 class="h6 mt-2 mb-1" data-i18n="pal_cochinilla_n"></h3>
+                        <p class="small" data-i18n="pal_cochinilla_d"></p>
+                    </div>
+                </div>
+                <p class="mt-3 mb-1" data-i18n="pal_note"></p>
+                <p data-i18n="pal_font"></p>
+            </div>
+        </section>
+    </main>
+    <footer class="py-4">
+        <div class="container">
+            <p class="mb-1" data-i18n="foot_copy"></p>
+            <p class="mb-1" data-i18n="foot_map"></p>
+            <p class="m-0"><a href="licencias.html" data-i18n="foot_legal"></a></p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/common.js"></script>
+    <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js"></script>
+    <script src="js/core.js"></script>
+    <script src="js/react-home.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,317 @@
+/* Paleta: ver justificación en index.html (#paleta) y README */
+:root {
+    --basalto: #12232A;
+    --cal: #F6F8F6;
+    --atlantico: #0A6F7A;
+    --atlantico-claro: #8ED8DC;
+    --jable: #E8D5A3;
+    --cochinilla: #A3264B;
+    --ocre: #6F4A00;
+    --fs: 1;
+    --bs-body-bg: var(--cal);
+    --bs-body-color: var(--basalto);
+    --bs-link-color: var(--atlantico);
+    --bs-link-hover-color: #064a52;
+    --bs-primary: var(--atlantico)
+}
+
+html[data-cb="1"] {
+    --atlantico: #005A8D;
+    --atlantico-claro: #9CD3F2;
+    --cochinilla: #8F3E00;
+    --ocre: #4D4D00;
+    --bs-link-hover-color: #00406A
+}
+
+html {
+    font-size: calc(16px*var(--fs))
+}
+
+body {
+    font-family: "Atkinson Hyperlegible", system-ui, sans-serif;
+    line-height: 1.6;
+    max-width: 100vw;
+    overflow-x: hidden
+}
+
+h1,
+h2,
+h3,
+.display-font {
+    font-family: "Bricolage Grotesque", "Atkinson Hyperlegible", sans-serif;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -.01em
+}
+
+p,
+li {
+    max-width: 70ch
+}
+
+:focus-visible {
+    outline: 3px solid var(--basalto);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px #fff
+}
+
+.skip-link {
+    position: absolute;
+    left: .5rem;
+    top: -4rem;
+    z-index: 2000;
+    background: #fff;
+    color: var(--basalto);
+    padding: .75rem 1rem;
+    font-weight: 700;
+    border: 3px solid var(--basalto)
+}
+
+.skip-link:focus {
+    top: .5rem
+}
+
+.btn,
+.form-control,
+.form-select {
+    min-height: 2.75rem
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--atlantico);
+    --bs-btn-border-color: var(--atlantico);
+    --bs-btn-color: #fff;
+    --bs-btn-hover-bg: #064a52;
+    --bs-btn-hover-border-color: #064a52;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-bg: #043b41;
+    --bs-btn-active-color: #fff
+}
+
+.btn-outline-light {
+    --bs-btn-color: var(--cal);
+    --bs-btn-border-color: var(--cal);
+    --bs-btn-hover-bg: var(--cal);
+    --bs-btn-hover-color: var(--basalto)
+}
+
+.btn-outline-dark {
+    --bs-btn-color: var(--basalto);
+    --bs-btn-border-color: var(--basalto);
+    --bs-btn-hover-bg: var(--basalto);
+    --bs-btn-hover-color: #fff
+}
+
+.navbar-roca {
+    background: var(--basalto)
+}
+
+.navbar-roca .nav-link,
+.navbar-roca .navbar-brand {
+    color: var(--cal)
+}
+
+.navbar-roca .nav-link:hover,
+.navbar-roca .nav-link[aria-current] {
+    color: var(--jable);
+    text-decoration: underline;
+    text-underline-offset: .35em
+}
+
+.navbar-roca .navbar-toggler {
+    border-color: var(--cal)
+}
+
+.navbar-roca .navbar-toggler-icon {
+    filter: invert(1)
+}
+
+.lang-btn[aria-pressed="true"] {
+    background: var(--jable);
+    color: var(--basalto);
+    border-color: var(--jable);
+    font-weight: 700
+}
+
+/* Hero: el origen como mapa de curvas de nivel */
+.hero {
+    background: var(--basalto);
+    color: var(--cal);
+    position: relative;
+    overflow: hidden
+}
+
+.hero h1 {
+    font-size: clamp(2.1rem, 6vw, 4rem)
+}
+
+.hero .lead {
+    color: #E3EAEA
+}
+
+.coord {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-size: clamp(1.25rem, 3.5vw, 2rem);
+    color: var(--jable);
+    border-left: 6px solid var(--atlantico-claro);
+    padding-left: 1rem
+}
+
+.coord small {
+    display: block;
+    font: 400 1rem "Atkinson Hyperlegible", sans-serif;
+    color: var(--atlantico-claro)
+}
+
+.contours {
+    width: 100%;
+    max-width: 420px;
+    height: auto
+}
+
+.contours .ring {
+    fill: none;
+    stroke: var(--atlantico-claro);
+    stroke-width: 1.5;
+    opacity: .5
+}
+
+.contours .pin {
+    fill: var(--jable)
+}
+
+.contours .halo {
+    fill: none;
+    stroke: var(--jable);
+    stroke-width: 2
+}
+
+.strata {
+    display: block;
+    width: 100%;
+    height: 60px
+}
+
+/* Tarjetas: corte inclinado como un estrato */
+.ruta-card {
+    border: 2px solid var(--basalto);
+    border-radius: 0;
+    background: #fff;
+    overflow: hidden
+}
+
+.ruta-card .foto {
+    aspect-ratio: 16/9;
+    background: var(--jable);
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+    color: var(--basalto)
+}
+
+.ruta-card .foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.badge-dif {
+    display: inline-flex;
+    gap: .4rem;
+    align-items: center;
+    font-weight: 700;
+    padding: .2rem .6rem;
+    border: 2px solid currentColor;
+    background: #fff
+}
+
+.dif-easy {
+    color: var(--atlantico)
+}
+
+.dif-medium {
+    color: var(--ocre)
+}
+
+.dif-hard {
+    color: var(--cochinilla)
+}
+
+.sec-jable {
+    background: var(--jable)
+}
+
+.swatch {
+    width: 100%;
+    height: 4rem;
+    border: 2px solid var(--basalto)
+}
+
+.form-label,
+legend {
+    font-weight: 700
+}
+
+.invalid-msg {
+    color: var(--cochinilla);
+    font-weight: 700
+}
+
+.is-invalid {
+    border: 3px solid var(--cochinilla) !important
+}
+
+#map {
+    height: 60vh;
+    min-height: 340px;
+    border: 2px solid var(--basalto)
+}
+
+@media(min-width:992px) {
+    #map {
+        height: 78vh;
+        position: sticky;
+        top: 1rem
+    }
+}
+
+.tramos li {
+    margin-bottom: .35rem
+}
+
+.list-ruta {
+    border: 2px solid var(--basalto);
+    background: #fff;
+    padding: 1rem;
+    margin-bottom: 1rem
+}
+
+.list-ruta[aria-current="true"] {
+    border-width: 5px
+}
+
+footer {
+    background: var(--basalto);
+    color: var(--cal)
+}
+
+footer a {
+    color: var(--atlantico-claro)
+}
+
+table caption {
+    font-weight: 700;
+    color: var(--basalto)
+}
+
+@media(prefers-reduced-motion:reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important
+    }
+}
