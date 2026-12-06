@@ -1,0 +1,367 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "estancos-tetir",
+    "name_es": "Parque Tecnológico – Los Estancos – Tetir",
+    "name_en": "Technology Park – Los Estancos – Tetir",
+    "difficulty": "medium",
+    "cats": [
+     "pueblos",
+     "barranco"
+    ],
+    "ascent_m": 70,
+    "desc_es": "Camino hacia el norte por las llanuras de Los Estancos hasta el núcleo de Tetir.",
+    "desc_en": "A walk north across the Los Estancos plains to the village of Tetir.",
+    "nota": "Trazado aproximado: sustituir por track real"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -13.8929,
+      28.52365
+     ],
+     [
+      -13.9005,
+      28.529
+     ],
+     [
+      -13.9112,
+      28.5352
+     ],
+     [
+      -13.923,
+      28.5418
+     ],
+     [
+      -13.938,
+      28.547
+     ],
+     [
+      -13.953,
+      28.554
+     ],
+     [
+      -13.966,
+      28.56
+     ],
+     [
+      -13.9805,
+      28.5655
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "estancos-tetir",
+    "name_es": "Salida: Parque Tecnológico",
+    "name_en": "Start: Technology Park",
+    "desc_es": "Antiguo aeropuerto de Los Estancos.",
+    "desc_en": "Former Los Estancos airport."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.8929,
+     28.52365
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "estancos-tetir",
+    "name_es": "Llanura de Los Estancos",
+    "name_en": "Los Estancos plain",
+    "desc_es": "Terreno abierto, sin sombra.",
+    "desc_en": "Open ground, no shade."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.9112,
+     28.5352
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "estancos-tetir",
+    "name_es": "Cauce seco",
+    "name_en": "Dry riverbed",
+    "desc_es": "Cruce de un barranco; atención tras lluvias.",
+    "desc_en": "Ravine crossing; take care after rain."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.953,
+     28.554
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "estancos-tetir",
+    "name_es": "Tetir",
+    "name_en": "Tetir",
+    "desc_es": "Final del recorrido en el pueblo.",
+    "desc_en": "End of the route in the village."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.9805,
+     28.5655
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rio-cabras",
+    "name_es": "Parque Tecnológico – Barranco de Río Cabras – Puerto del Rosario",
+    "name_en": "Technology Park – Río Cabras ravine – Puerto del Rosario",
+    "difficulty": "easy",
+    "cats": [
+     "barranco",
+     "costa"
+    ],
+    "ascent_m": 30,
+    "desc_es": "Paseo corto siguiendo el barranco hasta la capital de la isla.",
+    "desc_en": "Short walk along the ravine to the island's capital.",
+    "nota": "Trazado aproximado: sustituir por track real"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -13.8929,
+      28.52365
+     ],
+     [
+      -13.89,
+      28.5195
+     ],
+     [
+      -13.886,
+      28.514
+     ],
+     [
+      -13.881,
+      28.5085
+     ],
+     [
+      -13.876,
+      28.504
+     ],
+     [
+      -13.87,
+      28.5015
+     ],
+     [
+      -13.8627,
+      28.5004
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "rio-cabras",
+    "name_es": "Salida: Parque Tecnológico",
+    "name_en": "Start: Technology Park",
+    "desc_es": "Antiguo aeropuerto de Los Estancos.",
+    "desc_en": "Former Los Estancos airport."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.8929,
+     28.52365
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "rio-cabras",
+    "name_es": "Barranco de Río Cabras",
+    "name_en": "Río Cabras ravine",
+    "desc_es": "Tramo junto al cauce.",
+    "desc_en": "Stretch beside the riverbed."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.881,
+     28.5085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "rio-cabras",
+    "name_es": "Entrada a la ciudad",
+    "name_en": "City edge",
+    "desc_es": "Empiezan las calles urbanas.",
+    "desc_en": "Urban streets begin."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.87,
+     28.5015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "rio-cabras",
+    "name_es": "Puerto del Rosario",
+    "name_en": "Puerto del Rosario",
+    "desc_es": "Final en la capital, con servicios y transporte.",
+    "desc_en": "End in the capital, with services and transport."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.8627,
+     28.5004
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "casillas-del-angel",
+    "name_es": "Parque Tecnológico – Casillas del Ángel",
+    "name_en": "Technology Park – Casillas del Ángel",
+    "difficulty": "hard",
+    "cats": [
+     "pueblos",
+     "historia"
+    ],
+    "ascent_m": 150,
+    "desc_es": "Ruta larga hacia el suroeste por lomas y barrancos hasta Casillas del Ángel.",
+    "desc_en": "Long route southwest over hills and ravines to Casillas del Ángel.",
+    "nota": "Trazado aproximado: sustituir por track real"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -13.8929,
+      28.52365
+     ],
+     [
+      -13.9,
+      28.515
+     ],
+     [
+      -13.91,
+      28.5
+     ],
+     [
+      -13.923,
+      28.485
+     ],
+     [
+      -13.94,
+      28.47
+     ],
+     [
+      -13.958,
+      28.457
+     ],
+     [
+      -13.978,
+      28.447
+     ],
+     [
+      -13.997,
+      28.44
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "casillas-del-angel",
+    "name_es": "Salida: Parque Tecnológico",
+    "name_en": "Start: Technology Park",
+    "desc_es": "Antiguo aeropuerto de Los Estancos.",
+    "desc_en": "Former Los Estancos airport."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.8929,
+     28.52365
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "casillas-del-angel",
+    "name_es": "Lomas del interior",
+    "name_en": "Inland hills",
+    "desc_es": "Tramo expuesto; lleva agua.",
+    "desc_en": "Exposed stretch; bring water."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.923,
+     28.485
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "casillas-del-angel",
+    "name_es": "Barranco",
+    "name_en": "Ravine",
+    "desc_es": "Subidas y bajadas cortas.",
+    "desc_en": "Short ups and downs."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.958,
+     28.457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "casillas-del-angel",
+    "name_es": "Casillas del Ángel",
+    "name_en": "Casillas del Ángel",
+    "desc_es": "Final en el pueblo.",
+    "desc_en": "End in the village."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.997,
+     28.44
+    ]
+   }
+  }
+ ]
+}
